@@ -23,4 +23,9 @@
             "database_id": "9db15cf2-0f05-418c-bdb9-820ccaf90336",
         },
     ],
+    "assets": {
+        "directory": "./static",
+        "binding": "STATIC",
+        "not_found_handling": "404-page",
+    },
 }
