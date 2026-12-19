@@ -25,6 +25,7 @@
     ],
     "assets": {
         "directory": "./static",
+        "base_path": "/static/",
         "binding": "STATIC",
         "not_found_handling": "404-page",
     },
