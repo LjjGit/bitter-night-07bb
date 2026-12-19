@@ -6,7 +6,7 @@ export default {
         console.info(env.DB);
         const stmt = env.DB.prepare('SELECT * FROM users;');
         const results = await stmt.all();
-        return Response.json(results);
+        return Response.json(results) + '123456';
     },
 
     async scheduled(controller, env, ctx) {
